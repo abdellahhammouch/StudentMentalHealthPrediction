@@ -1,0 +1,12 @@
+/.venv
+/.venv-airflow
+.env
+password.txt
+__pycache__/
+*.py[cod]
+data/processed/
+models/*.joblib
+models/metrics.json
+models/metrics_history.csv
+models/model_comparison.csv
+logs/
