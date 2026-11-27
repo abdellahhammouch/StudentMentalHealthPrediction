@@ -60,5 +60,8 @@ def build_preprocessor():
          ('ord', ord_pipe, ORD_COLS),
          ('bin', bin_enc, BIN_COLS),
          ('nom', nom_enc, NOM_COLS)],
-        verbose_feature_names_out=False).set_output(transform='pandas')
+        verbose_feature_names_out=False)
+    pre.set_output(transform='pandas')
     return pre
+
+
